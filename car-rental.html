@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html class="h-full antialiased" lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+  <title>booktriptoday.online | Executive Car Rentals, Airport Pickup &amp; 24/7 Rental Desk</title>
+  <meta name="description" content="Reserve airport and city car rentals, electric sedans, and family SUVs with booktriptoday.online. 24/7 rental support at +1 (888) 905-7705." />
+  <meta name="author" content="booktriptoday.online" />
+  <meta name="theme-color" content="#EF2312" />
+  <link rel="icon" type="image/png" href="assets/images/logo-red.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .rounded-4xl { border-radius: 2rem; }
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .line-clamp-2 {
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    @keyframes ctaImagePulse {
+      0%, 100% { transform: scale(1) rotate(0deg); }
+      25% { transform: scale(1.06) rotate(-8deg); }
+      50% { transform: scale(1) rotate(0deg); }
+      75% { transform: scale(1.06) rotate(8deg); }
+    }
+    .cta-image-pulse { animation: ctaImagePulse 2s ease-in-out infinite; transform-origin: center; }
+
+    @keyframes ctaDotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(1.3); }
+    }
+    .cta-dot-pulse { animation: ctaDotPulse 1.4s ease-in-out infinite; }
+
+    @keyframes carGlide {
+      0%, 100% { transform: translateX(0); }
+      50% { transform: translateX(5px); }
+    }
+    .car-glide { animation: carGlide 2.8s ease-in-out infinite; }
+
+    @keyframes heroFadeUp {
+      0% { opacity: 0; transform: translateY(24px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .hero-fade-2 { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.20s both; }
+    .hero-fade-3 { animation: heroFadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.35s both; }
+
+    @keyframes serviceIn {
+      0% { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .service-item { animation: serviceIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) both; }
+    .service-item:nth-child(1) { animation-delay: 0.2s; }
+    .service-item:nth-child(2) { animation-delay: 0.3s; }
+    .service-item:nth-child(3) { animation-delay: 0.4s; }
+    .service-item:nth-child(4) { animation-delay: 0.5s; }
+
+    @keyframes ctaRingRing {
+      0%, 100% { transform: rotate(0deg); }
+      10% { transform: rotate(-22deg); }
+      20% { transform: rotate(18deg); }
+      30% { transform: rotate(-14deg); }
+      40% { transform: rotate(12deg); }
+      50% { transform: rotate(-9deg); }
+      60% { transform: rotate(7deg); }
+      70% { transform: rotate(-5deg); }
+      80% { transform: rotate(3deg); }
+      90% { transform: rotate(-2deg); }
+    }
+    .cta-ring, .hero-phone, .header-phone-wiggle {
+      animation: ctaRingRing 1.4s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes heroRingRipple {
+      0% { transform: scale(1); opacity: 0.95; }
+      70% { opacity: 0.15; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+    .hero-ring {
+      animation: heroRingRipple 1.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+      border: 2.5px solid #ffffff;
+      border-radius: 9999px;
+    }
+    .hero-ring-2 { animation-delay: 0.6s; }
+
+    @keyframes shimmer {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(200%); }
+    }
+    .shimmer { animation: shimmer 2.5s ease-in-out infinite; }
+
+    @keyframes ribbonShine {
+      0% { transform: translateX(-120%); }
+      60% { transform: translateX(120%); }
+      100% { transform: translateX(120%); }
+    }
+    .ribbon { position: relative; overflow: hidden; }
+    .ribbon-shine { animation: ribbonShine 3.2s ease-in-out infinite; }
+    .ribbon:nth-child(2) .ribbon-shine { animation-delay: 0.4s; }
+    .ribbon:nth-child(3) .ribbon-shine { animation-delay: 0.8s; }
+    .ribbon:nth-child(4) .ribbon-shine { animation-delay: 1.2s; }
+
+    @keyframes arrowSlide {
+      0%, 100% { transform: translateX(0); opacity: 0.8; }
+      50% { transform: translateX(3px); opacity: 1; }
+    }
+    .arrow-slide { animation: arrowSlide 1.6s ease-in-out infinite; }
+
+    .faq-chevron { transition: transform 0.3s ease; }
+    .faq-chevron.open { transform: rotate(180deg); }
+
+    .policy-content h2 { font-size: 1.25rem; font-weight: 900; color: #EF2312; margin: 1.5rem 0 0.65rem; }
+    .policy-content h3 { font-size: 1rem; font-weight: 800; color: #18181B; margin: 1.1rem 0 0.4rem; }
+    .policy-content p { margin-bottom: 0.75rem; }
+    .policy-content ul, .policy-content ol { padding-left: 1.25rem; margin-bottom: 0.9rem; list-style: disc; }
+    .policy-content ol { list-style: decimal; }
+    .policy-content li { margin-bottom: 0.3rem; }
+    .policy-content table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.82rem; }
+    .policy-content th, .policy-content td { border: 1px solid #D4D4D8; padding: 0.55rem 0.7rem; text-align: left; }
+    .policy-content th { background: #F4F4F5; font-weight: 800; color: #18181B; }
+    .callout-box { background: #FAFAFA; border: 1px solid #D4D4D8; border-left: 4px solid #EF2312; border-radius: 0.75rem; padding: 1rem 1.2rem; margin-bottom: 1.25rem; }
+
+    .policy-content-scroll::-webkit-scrollbar { width: 8px; }
+    .policy-content-scroll::-webkit-scrollbar-track { background: #F4F4F5; }
+    .policy-content-scroll::-webkit-scrollbar-thumb { background: #D4D4D8; border-radius: 4px; }
+    .policy-content-scroll::-webkit-scrollbar-thumb:hover { background: #A1A1AA; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hero-fade-2, .hero-fade-3, .service-item, .cta-ring, .hero-phone, .header-phone-wiggle, .hero-ring, .shimmer, .ribbon-shine, .arrow-slide, .cta-image-pulse, .cta-dot-pulse, .car-glide {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-full bg-white text-black flex flex-col pb-20 min-[550px]:pb-0">
+
+  <!-- DESKTOP HEADER (>= 550px) -->
+  <div class="hidden min-[550px]:block">
+    <header class="fixed top-0 left-0 w-full z-50">
+      <div class="w-full flex items-center justify-center gap-3 overflow-hidden h-11" style="background:#18181B">
+        <svg class="car-glide w-6 h-6 text-[#FCA5A5] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/>
+          <circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>
+        </svg>
+        <span class="text-white tracking-tight text-[14px] md:text-[16px] font-black">booktriptoday.online — Exclusive Car Rental Deals &amp; Airport Fleet Savings (Up to 30% OFF)</span>
+      </div>
+
+      <div class="w-full bg-white shadow-sm border-b border-black/5">
+        <div class="relative flex items-center justify-between px-4 sm:px-6 md:px-8 lg:px-12 py-2">
+          <a aria-label="booktriptoday.online Home" class="flex items-center group cursor-pointer flex-shrink-0 z-10" href="index.html">
+            <img alt="booktriptoday.online" class="object-contain transition-transform duration-300 group-hover:scale-105 w-auto" src="assets/images/logo-red.png" style="height:48px;width:auto" />
+          </a>
+
+          <nav class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 hidden md:flex items-center gap-6 lg:gap-9 xl:gap-11">
+            <a class="relative flex items-center text-[12px] lg:text-[13px] xl:text-[14px] tracking-wider py-1 text-[#EF2312] font-black" href="#fleet">
+              CAR RENTALS
+              <span class="absolute -bottom-0.5 left-0 right-0 h-0.5" style="background:#EF2312"></span>
+            </a>
+            <a class="relative flex items-center text-[12px] lg:text-[13px] xl:text-[14px] tracking-wider py-1 text-[#18181B] hover:text-[#EF2312] font-black transition-colors" href="#deals">DEALS</a>
+            <a class="relative flex items-center text-[12px] lg:text-[13px] xl:text-[14px] tracking-wider py-1 text-[#18181B] hover:text-[#EF2312] font-black transition-colors" href="tel:+18889057705">LIVE HELP?</a>
+            <a class="relative flex items-center text-[12px] lg:text-[13px] xl:text-[14px] tracking-wider py-1 text-[#18181B] hover:text-[#EF2312] font-black transition-colors" href="contact.html">CONTACT US</a>
+          </nav>
+
+          <div class="flex items-center flex-shrink-0 z-10">
+            <a aria-label="Call +1 (888) 905-7705" class="group relative flex items-center gap-3 rounded-lg px-3.5 py-1.5 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_10px_24px_-8px_rgba(239,35,18,0.35)]" href="tel:+18889057705" style="border:1.5px solid #D4D4D8;background:#FFFFFF">
+              <span class="relative flex items-center justify-center flex-shrink-0 w-10 h-10 rounded-full" style="background:#EF2312">
+                <svg class="cta-image-pulse w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span class="cta-dot-pulse absolute -top-0.5 -right-0.5 w-3 h-3 rounded-full bg-green-400 border-2 border-white"></span>
+              </span>
+              <span class="relative flex flex-col leading-none text-left">
+                <span class="tracking-tight text-[18px] lg:text-[19px]" style="color:#EF2312;font-weight:900">+1 (888) 905-7705</span>
+                <span class="mt-1 tracking-wide text-[11px]" style="color:#18181B;font-weight:800">Talk to our rental agent</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- MOBILE HEADER (< 550px) — No Menu Option on Right -->
+  <div class="block min-[550px]:hidden">
+    <header class="fixed top-0 left-0 w-full z-[200] bg-white border-b border-black/10 shadow-sm">
+      <div class="flex items-center justify-between gap-2 px-3.5 py-2 max-w-7xl mx-auto w-full">
+        <a aria-label="booktriptoday.online Home" class="flex items-center cursor-pointer flex-shrink-0" href="index.html">
+          <img alt="booktriptoday.online" class="object-contain" src="assets/images/logo-red.png" style="height:34px;width:auto" />
+        </a>
+        <a aria-label="Call +1 (888) 905-7705" class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-white active:scale-[0.97] transition-transform flex-shrink-0" href="tel:+18889057705" style="background:#EF2312">
+          <svg aria-hidden="true" class="header-phone-wiggle flex-shrink-0" height="18" viewBox="0 0 24 24" width="18" fill="none" stroke="#ffffff" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span class="flex flex-col leading-none text-left">
+            <span class="text-[13px] font-black tracking-tight text-white">+1 (888) 905-7705</span>
+            <span class="text-[9.5px] font-bold text-red-100 mt-0.5">Call 24/7 Toll Free</span>
+          </span>
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <!-- DESKTOP HERO (>= 550px) -->
+    <div class="hidden min-[550px]:block">
+      <section class="relative w-full overflow-hidden bg-white" id="hero">
+        <div class="absolute inset-0 z-0">
+          <img alt="Executive Black Sedan on Highway" class="object-cover object-center w-full h-full" src="https://images.unsplash.com/photo-1759002369921-ba54006bff01?auto=format&fit=crop&w=1600&q=85" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" style="opacity:0.24;filter:contrast(1.06)" />
+          <div aria-hidden="true" class="absolute inset-0" style="background:linear-gradient(95deg, rgba(255,255,255,0.97) 0%, rgba(255,255,255,0.88) 48%, rgba(255,255,255,0.22) 100%)"></div>
+          <div aria-hidden="true" class="absolute inset-x-0 bottom-0 h-36 pointer-events-none" style="background:linear-gradient(180deg, rgba(255,255,255,0) 0%, #ffffff 100%)"></div>
+        </div>
+
+        <div class="relative z-10 w-full">
+          <div class="grid lg:grid-cols-[1.05fr_1.1fr] items-center gap-8">
+            <div class="flex flex-col justify-center pl-8 sm:pl-12 lg:pl-16 xl:pl-24 pr-6 pt-36 lg:pt-40 pb-10">
+              <h1 class="leading-[1.05] tracking-tight mb-4 sm:mb-5" style="color:#EF2312;font-weight:900">
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px]">
+                  <span class="inline-block" style="color:#18181B;font-weight:900;font-size:1.12em">24/7</span> Car Rental
+                </span>
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px]" style="color:#EF2312">Reservations &amp;</span>
+                <span class="block text-[34px] sm:text-[40px] md:text-[46px] lg:text-[52px]" style="color:#18181B">Fleet Support</span>
+              </h1>
+              <p class="hero-fade-2 text-base sm:text-lg md:text-xl lg:text-2xl mb-7 tracking-tight" style="color:#27272A;font-weight:800">
+                Skip counter lines. Save up to 30% on airport pickups, luxury sedans, electric vehicles &amp; 7-seat SUVs nationwide.
+              </p>
+              <a aria-label="Call +1 (888) 905-7705" class="hero-fade-3 group inline-block w-full max-w-[350px] transition-transform duration-300 hover:-translate-y-0.5 active:scale-[0.98]" href="tel:+18889057705">
+                <div class="relative overflow-hidden flex items-center justify-start gap-3 px-7 py-3.5 rounded-md transition-all duration-300 group-hover:shadow-[0_20px_40px_-12px_rgba(239,35,18,0.45)]" style="background:#EF2312;box-shadow:0 12px 28px -10px rgba(239, 35, 18, 0.45);border:2px solid #D4D4D8">
+                  <span class="relative flex items-center justify-center w-9 h-9 flex-shrink-0 rounded-full bg-white/15">
+                    <svg class="cta-ring w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                  </span>
+                  <span class="relative text-white tracking-tight text-xl md:text-[23px]" style="font-weight:900">+1 (888) 905-7705</span>
+                </div>
+                <div class="mt-2.5 px-1">
+                  <span class="text-[13px] tracking-[0.15em] uppercase" style="color:#18181B;font-weight:900">24/7 Support | Zero Counter Wait</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="hidden lg:flex items-center justify-center pr-12 pt-32 pb-6">
+              <div class="relative rounded-3xl overflow-hidden shadow-2xl border-2 border-zinc-200 max-w-[640px] w-full">
+                <img alt="Executive Black Grand Tourer" class="w-full h-[360px] object-cover" src="https://images.unsplash.com/photo-1759002369921-ba54006bff01?auto=format&fit=crop&w=1200&q=85" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+                <div class="absolute top-4 left-4 bg-[#18181B]/90 text-white px-3.5 py-1.5 rounded-full text-[11px] font-black tracking-wider">
+                  TERMINAL CURBSIDE • UNLIMITED MILES
+                </div>
+                <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-sm rounded-xl p-4 flex items-center justify-between border border-zinc-200 shadow-lg">
+                  <div>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-[#EF2312]">LIVE RENTAL DESK</span>
+                    <p class="text-sm font-black text-[#18181B]">Airport Pickup • Extensions • One-Way</p>
+                  </div>
+                  <a href="tel:+18889057705" class="px-4 py-2 rounded-lg text-xs font-black text-white" style="background:#EF2312">Call Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Service Quick-Call Tiles -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 md:px-8 lg:px-10 pt-4 pb-10">
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+            <a aria-label="Call for New Car Rentals" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5" href="tel:+18889057705" style="border:1.5px solid #D4D4D8;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#EF2312]/10 text-[#EF2312] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+              </span>
+              <span class="text-[14px] md:text-[15px] tracking-[0.06em] uppercase font-black" style="color:#18181B">NEW RENTALS</span>
+            </a>
+            <a aria-label="Call for Rental Extensions" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5" href="tel:+18889057705" style="border:1.5px solid #D4D4D8;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#EF2312]/10 text-[#EF2312] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <span class="text-[14px] md:text-[15px] tracking-[0.06em] uppercase font-black" style="color:#18181B">EXTENSIONS</span>
+            </a>
+            <a aria-label="Call for One-Way Rentals" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5" href="tel:+18889057705" style="border:1.5px solid #D4D4D8;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#EF2312]/10 text-[#EF2312] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </span>
+              <span class="text-[14px] md:text-[15px] tracking-[0.06em] uppercase font-black" style="color:#18181B">ONE-WAY TRIPS</span>
+            </a>
+            <a aria-label="Call for Cancellations and Refunds" class="service-item group flex items-center justify-center gap-3 px-4 py-4 rounded-lg transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5" href="tel:+18889057705" style="border:1.5px solid #D4D4D8;background:#ffffff">
+              <span class="w-10 h-10 rounded-full flex items-center justify-center bg-[#EF2312]/10 text-[#EF2312] flex-shrink-0">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </span>
+              <span class="text-[14px] md:text-[15px] tracking-[0.06em] uppercase font-black" style="color:#18181B">REFUNDS &amp; CHANGES</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- MOBILE HERO (< 550px) -->
+    <div class="block min-[550px]:hidden">
+      <section class="relative w-full bg-white pt-[56px] overflow-x-hidden">
+        <div class="w-full py-2 px-3 flex items-center justify-center" style="background:#18181B">
+          <p class="text-white text-[13px] tracking-wide text-center font-black">Reserve Executive Car Rentals — Pickup &amp; Support</p>
+        </div>
+        <div class="relative w-full">
+          <img alt="Black Luxury Rental Sedan" class="w-full h-48 object-cover block" src="https://images.unsplash.com/photo-1759002369921-ba54006bff01?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+        </div>
+        <div class="w-full py-2.5 px-3 text-center" style="background:#18181B">
+          <p class="text-white text-[15px] tracking-wide font-black">Airport Pickup, Extensions &amp; One-Way Trips</p>
+        </div>
+        <div class="w-full pt-3 pb-1 px-3 text-center bg-white">
+          <p class="text-[#18181B] text-[13px] tracking-wide font-black">No Hold – Rental Agent Ready In 5 Sec</p>
+        </div>
+        <div class="w-full px-3 pb-4 pt-2.5 bg-white">
+          <a aria-label="Call +1 (888) 905-7705" class="relative flex items-center justify-center gap-3 w-full rounded-lg py-2.5 px-5 text-white active:scale-[0.98] transition-transform overflow-hidden" href="tel:+18889057705" style="background:#EF2312;box-shadow:0 12px 28px -10px rgba(239, 35, 18, 0.45);border:2px solid #D4D4D8">
+            <span class="shimmer pointer-events-none absolute inset-0 rounded-lg overflow-hidden"><span class="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent"></span></span>
+            <span class="relative z-10 flex items-center justify-center flex-shrink-0 w-9 h-9">
+              <span class="hero-ring absolute inset-0"></span>
+              <span class="hero-ring hero-ring-2 absolute inset-0"></span>
+              <span class="absolute inset-0 rounded-full border-2 border-white"></span>
+              <svg aria-hidden="true" class="hero-phone relative z-10" fill="#ffffff" height="18" viewBox="0 0 24 24" width="18"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg>
+            </span>
+            <span class="relative z-10 tracking-tight leading-none truncate text-[17px] font-black text-white">Call Now: +1 (888) 905-7705</span>
+          </a>
+        </div>
+        <div class="w-full px-3 pb-4 bg-white">
+          <div class="overflow-hidden rounded-2xl border border-[#EF2312]/40 shadow-sm">
+            <img alt="Silver Touring SUV on Scenic Road" class="w-full h-40 object-cover object-center block" src="https://images.unsplash.com/photo-1759051980916-7ef4987c18ce?auto=format&fit=crop&w=900&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+          </div>
+        </div>
+      </section>
+
+      <!-- MOBILE SUPPORT RIBBONS -->
+      <section class="w-full bg-white px-4 pt-2 pb-6">
+        <a aria-label="Call for 24/7 support, no hold times" class="block w-full rounded-lg px-4 py-3 mb-4 active:scale-[0.98] transition-transform" href="tel:+18889057705" style="background:#18181B">
+          <div class="flex items-center justify-center gap-3">
+            <svg aria-hidden="true" class="hero-phone flex-shrink-0" fill="none" height="18" stroke="#FCA5A5" stroke-width="2" viewBox="0 0 24 24" width="18"><path d="M13 2a9 9 0 0 1 9 9"/><path d="M13 6a5 5 0 0 1 5 5"/><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <p class="text-white text-[14px] tracking-tight uppercase leading-none font-black">24/7 Support</p>
+            <span class="w-px h-4 mx-1 bg-[#FCA5A5]/60"></span>
+            <p class="text-white text-[14px] tracking-tight uppercase leading-none font-black">Zero Counter Wait</p>
+          </div>
+        </a>
+        <div class="flex flex-col gap-2.5">
+          <a aria-label="Call for New Rentals" class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform" href="tel:+18889057705" style="background:#ffffff;border:1.5px solid #EF2312">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" style="background:linear-gradient(90deg, transparent, #EF231226, transparent)"></span>
+            <span class="w-8 h-8 rounded-full bg-[#EF2312]/10 text-[#EF2312] flex items-center justify-center font-black text-xs">01</span>
+            <span class="flex-1 text-[15px] tracking-tight uppercase leading-none font-black" style="color:#18181B">New Car Rentals</span>
+            <svg class="arrow-slide text-[#EF2312]" fill="none" height="20" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="20"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <a aria-label="Call for Rental Extensions" class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform" href="tel:+18889057705" style="background:#ffffff;border:1.5px solid #EF2312">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" style="background:linear-gradient(90deg, transparent, #EF231226, transparent)"></span>
+            <span class="w-8 h-8 rounded-full bg-[#EF2312]/10 text-[#EF2312] flex items-center justify-center font-black text-xs">02</span>
+            <span class="flex-1 text-[15px] tracking-tight uppercase leading-none font-black" style="color:#18181B">Trip Extensions</span>
+            <svg class="arrow-slide text-[#EF2312]" fill="none" height="20" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="20"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <a aria-label="Call for One-Way Pickups" class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform" href="tel:+18889057705" style="background:#ffffff;border:1.5px solid #EF2312">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" style="background:linear-gradient(90deg, transparent, #EF231226, transparent)"></span>
+            <span class="w-8 h-8 rounded-full bg-[#EF2312]/10 text-[#EF2312] flex items-center justify-center font-black text-xs">03</span>
+            <span class="flex-1 text-[15px] tracking-tight uppercase leading-none font-black" style="color:#18181B">One-Way Drop-Offs</span>
+            <svg class="arrow-slide text-[#EF2312]" fill="none" height="20" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="20"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <a aria-label="Call for Changes and Refunds" class="ribbon flex items-center gap-3 rounded-2xl px-3.5 py-3 active:scale-[0.98] transition-transform" href="tel:+18889057705" style="background:#ffffff;border:1.5px solid #EF2312">
+            <span aria-hidden="true" class="ribbon-shine pointer-events-none absolute inset-y-0 -left-1/3 w-1/3" style="background:linear-gradient(90deg, transparent, #EF231226, transparent)"></span>
+            <span class="w-8 h-8 rounded-full bg-[#EF2312]/10 text-[#EF2312] flex items-center justify-center font-black text-xs">04</span>
+            <span class="flex-1 text-[15px] tracking-tight uppercase leading-none font-black" style="color:#18181B">Changes &amp; Refunds</span>
+            <svg class="arrow-slide text-[#EF2312]" fill="none" height="20" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="20"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <!-- TRUST STRIP & WHY CHOOSE booktriptoday.online -->
+    <section class="py-10 sm:py-12 lg:py-14 bg-white w-full" id="features">
+      <div class="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-10 sm:mb-14">
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white" style="border:1.5px solid #D4D4D8">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#EF2312]/10 text-[#EF2312] transition-transform duration-300 group-hover:scale-110">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="text-[12px] sm:text-sm mb-0.5 uppercase tracking-[0.08em] font-black" style="color:#EF2312">Official Website</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-black" style="color:#18181B">booktriptoday.online</p>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#18181B">24/7 Rental Desk</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white" style="border:1.5px solid #D4D4D8">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#EF2312]/10 text-[#EF2312] transition-transform duration-300 group-hover:scale-110">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3 class="text-[12px] sm:text-sm mb-0.5 uppercase tracking-[0.08em] font-black" style="color:#EF2312">350+ Hubs</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-black" style="color:#18181B">Airports &amp; Cruise Ports</p>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#18181B">Nationwide &amp; Global Pickup</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white" style="border:1.5px solid #D4D4D8">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#EF2312]/10 text-[#EF2312] transition-transform duration-300 group-hover:scale-110">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+            </div>
+            <h3 class="text-[12px] sm:text-sm mb-0.5 uppercase tracking-[0.08em] font-black" style="color:#EF2312">Transparent Rates</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-black" style="color:#18181B">Zero Hidden Fees</p>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#18181B">booktriptoday.online</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white" style="border:1.5px solid #D4D4D8">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#EF2312]/10 text-[#EF2312] transition-transform duration-300 group-hover:scale-110">
+              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+            </div>
+            <h3 class="text-[12px] sm:text-sm mb-0.5 uppercase tracking-[0.08em] font-black" style="color:#EF2312">Independent</h3>
+            <p class="text-[13px] sm:text-sm mb-0.5 font-black" style="color:#18181B">Rental Agency</p>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#18181B">Multi-fleet unbiased choices</p>
+          </div>
+        </div>
+
+        <div class="text-center mb-8 sm:mb-10">
+          <h2 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl leading-tight font-black" style="color:#18181B">Why Rent With <span style="color:#EF2312">booktriptoday.online</span>?</h2>
+          <div class="w-12 h-1 rounded-full mt-3 mx-auto" style="background:#EF2312"></div>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white" style="border:1.5px solid #D4D4D8">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#18181B] text-white">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3 class="text-[13px] sm:text-sm mb-1.5 uppercase tracking-[0.08em] font-black" style="color:#18181B">Upfront Daily Rates</h3>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#18181B">Unlimited mileage options, taxes, and coverage rules clearly explained before pickup.</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white" style="border:1.5px solid #D4D4D8">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#EF2312] text-white">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <h3 class="text-[13px] sm:text-sm mb-1.5 uppercase tracking-[0.08em] font-black" style="color:#18181B">24/7 Rental Desk</h3>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#18181B">Live human assistance for flight-delay pickup adjustments, extensions, and upgrades.</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white" style="border:1.5px solid #D4D4D8">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#18181B] text-white">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3 class="text-[13px] sm:text-sm mb-1.5 uppercase tracking-[0.08em] font-black" style="color:#18181B">Contactless EV &amp; Luxury</h3>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#18181B">Choose zero-emission electric sedans, grand tourers, or spacious 7-passenger SUVs.</p>
+          </div>
+
+          <div class="group flex flex-col items-center text-center rounded-xl p-4 sm:p-5 bg-white" style="border:1.5px solid #D4D4D8">
+            <div class="w-12 h-12 rounded-full flex items-center justify-center mb-3 bg-[#EF2312] text-white">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+            <h3 class="text-[13px] sm:text-sm mb-1.5 uppercase tracking-[0.08em] font-black" style="color:#EF2312">One-Way &amp; Port Drop-Off</h3>
+            <p class="text-[11px] sm:text-xs leading-snug font-bold opacity-75" style="color:#18181B">Flexible cross-city return locations linking airport arrivals straight to cruise piers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- POPULAR VEHICLE CLASSES & FLEET CAROUSEL -->
+    <section class="relative py-8 sm:py-10 bg-white w-full overflow-hidden" id="fleet">
+      <div class="relative z-10 w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+        <div class="text-center mb-8 sm:mb-10">
+          <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-black leading-tight tracking-tight">Popular Rental Fleet</h2>
+          <div class="w-16 h-1 bg-[#EF2312] rounded-full mt-3 mx-auto"></div>
+        </div>
+
+        <div class="relative">
+          <button id="fleetScrollLeft" aria-label="Scroll fleet left" class="hidden sm:flex absolute left-0 top-1/3 -translate-y-1/2 -translate-x-2 lg:-translate-x-4 z-20 w-11 h-11 rounded-full bg-white shadow-lg border border-gray-200 items-center justify-center hover:bg-red-50 hover:border-[#EF2312] transition-all">
+            <svg fill="none" height="20" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="20"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button id="fleetScrollRight" aria-label="Scroll fleet right" class="hidden sm:flex absolute right-0 top-1/3 -translate-y-1/2 translate-x-2 lg:translate-x-4 z-20 w-11 h-11 rounded-full bg-white shadow-lg border border-gray-200 items-center justify-center hover:bg-red-50 hover:border-[#EF2312] transition-all">
+            <svg fill="none" height="20" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" width="20"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+
+          <div id="fleetCarousel" class="flex gap-4 sm:gap-5 overflow-x-auto scroll-smooth pb-6 px-1 hide-scrollbar" style="scroll-snap-type:x mandatory">
+            <div class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Executive Electric Sedan" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1759002369921-ba54006bff01?auto=format&fit=crop&w=800&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Executive Electric Sedan</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">5 Seats · Auto · Fast Charge</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Curbside Key • Unlimited Mileage</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$84<span class="text-xs font-bold text-gray-500">/day</span></p>
+                  </div>
+                  <a href="tel:+18889057705" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Touring 7-Seat SUV" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1759051980916-7ef4987c18ce?auto=format&fit=crop&w=800&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Touring 7-Seat SUV</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">7 Seats · AWD · 4 Large Bags</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Airport Terminal • Child Seat Ready</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$79<span class="text-xs font-bold text-gray-500">/day</span></p>
+                  </div>
+                  <a href="tel:+18889057705" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Black Grand Touring Sedan" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1763789381177-cd8a04aaa2ef?auto=format&fit=crop&w=800&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Black Grand Tourer</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">5 Seats · Leather · Navigation</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Express Lane • Zero-Deductible Option</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$94<span class="text-xs font-bold text-gray-500">/day</span></p>
+                  </div>
+                  <a href="tel:+18889057705" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Urban Midsize Crossover" class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Urban Midsize Crossover</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">5 Seats · Hybrid · Apple/Android Sync</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">City &amp; Airport • Free Cancel Window</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$52<span class="text-xs font-bold text-gray-500">/day</span></p>
+                  </div>
+                  <a href="tel:+18889057705" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="group bg-white rounded-4xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-200 flex flex-col flex-shrink-0 w-[265px] lg:w-[285px] p-3" style="scroll-snap-align:start">
+              <div class="relative h-40 overflow-hidden flex-shrink-0 rounded-3xl">
+                <img alt="Sport Touring Sedan" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" src="https://images.unsplash.com/photo-1783123932464-4542149005ab?auto=format&fit=crop&w=800&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+              </div>
+              <div class="pt-3 flex-1 flex flex-col">
+                <h3 class="text-xl font-extrabold text-black mb-1.5 tracking-tight">Sport Touring Sedan</h3>
+                <div class="space-y-1 mb-4">
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">5 Seats · Auto · Cruise Control</p>
+                  <p class="text-xs sm:text-sm text-gray-600 font-medium">Coastal Highway • Unlimited Miles</p>
+                </div>
+                <div class="mt-auto flex items-end justify-between gap-2">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-wider text-gray-400 font-bold">from</p>
+                    <p class="text-xl font-extrabold text-black tracking-tight">$64<span class="text-xs font-bold text-gray-500">/day</span></p>
+                  </div>
+                  <a href="tel:+18889057705" class="bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-bold px-3.5 py-2 rounded-full transition-all shadow-md whitespace-nowrap">Book Now</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CREATIVE FORM-FREE INTERACTIVE RENTAL DURATION & TIER ESTIMATOR -->
+    <section class="w-full bg-[#FAFAFA] py-10 px-4 sm:px-8 lg:px-12 xl:px-16 border-y border-zinc-200">
+      <div class="max-w-5xl mx-auto bg-white rounded-3xl p-6 sm:p-8 shadow-sm border border-zinc-200 grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-8 items-center">
+        <div>
+          <span class="inline-block text-[10px] uppercase tracking-widest px-3 py-1 rounded-full mb-2 font-black" style="color:#EF2312;background:#EF231214">INSTANT RATE PREVIEW</span>
+          <h2 class="text-2xl sm:text-3xl font-black mb-2" style="color:#18181B">Preview Your Rental Tier &amp; Trip Savings</h2>
+          <p class="text-sm font-semibold text-zinc-600 mb-5">Tap a vehicle tier and duration to preview typical weekly savings — then call our rental desk to lock in live availability.</p>
+
+          <div class="space-y-4">
+            <div>
+              <p class="text-xs font-black uppercase tracking-wider text-zinc-500 mb-2">1. Choose Vehicle Class</p>
+              <div class="flex flex-wrap gap-2" id="tierSelector">
+                <button type="button" data-tier="compact" data-rate="42" class="tier-btn px-4 py-2 rounded-full text-xs font-black border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">Compact / Economy ($42/day)</button>
+                <button type="button" data-tier="ev" data-rate="84" class="tier-btn px-4 py-2 rounded-full text-xs font-black border transition-all" style="background:#EF2312;border-color:#EF2312;color:#ffffff">Electric Luxury ($84/day)</button>
+                <button type="button" data-tier="suv" data-rate="79" class="tier-btn px-4 py-2 rounded-full text-xs font-black border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">7-Seat SUV ($79/day)</button>
+              </div>
+            </div>
+
+            <div>
+              <p class="text-xs font-black uppercase tracking-wider text-zinc-500 mb-2">2. Choose Rental Duration</p>
+              <div class="flex flex-wrap gap-2" id="durationSelector">
+                <button type="button" data-days="3" data-disc="0.05" class="dur-btn px-4 py-2 rounded-full text-xs font-black border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">Weekend (3 Days • 5% Off)</button>
+                <button type="button" data-days="7" data-disc="0.18" class="dur-btn px-4 py-2 rounded-full text-xs font-black border transition-all" style="background:#EF2312;border-color:#EF2312;color:#ffffff">Weekly (7 Days • 18% Off)</button>
+                <button type="button" data-days="14" data-disc="0.28" class="dur-btn px-4 py-2 rounded-full text-xs font-black border transition-all" style="background:#ffffff;border-color:#D4D4D8;color:#18181B">Extended (14 Days • 28% Off)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl p-6 sm:p-7 text-white" style="background:#18181B">
+          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-black tracking-wider mb-3" style="background:#EF2312;color:#FFFFFF" id="estBadge">WEEKLY DEAL • 18% OFF</span>
+          <div class="flex items-baseline gap-3 mb-1">
+            <span class="text-lg text-zinc-400 line-through font-bold" id="estOriginal">$588</span>
+            <span class="text-4xl font-black text-white" id="estFinal">$482</span>
+          </div>
+          <p class="text-xs font-bold text-red-200 mb-4" id="estNote">Estimated 7-day Electric Luxury rental • Saves $106</p>
+          <ul class="space-y-1.5 text-xs font-semibold text-zinc-200 mb-5">
+            <li>• Unlimited mileage options &amp; terminal pickup</li>
+            <li>• Contactless key handoff &amp; 24/7 roadside help</li>
+            <li>• Zero counter wait when booked via booktriptoday.online</li>
+          </ul>
+          <a href="tel:+18889057705" class="flex items-center justify-center gap-2 w-full py-3 rounded-xl font-black text-sm text-white transition-all hover:opacity-95" style="background:#EF2312">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>Call to Lock Rate: +1 (888) 905-7705</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 STEPS TO DRIVING (HOW IT WORKS) -->
+    <section class="w-full bg-white px-4 sm:px-8 lg:px-12 xl:px-16 py-8" id="how-it-works">
+      <div class="text-center mb-6">
+        <span class="inline-block text-[10px] uppercase tracking-widest px-3 py-1 rounded-full mb-2 font-black" style="color:#EF2312;background:#EF231214">3 Steps to Driving</span>
+        <h2 class="text-2xl sm:text-3xl font-black" style="color:#18181B">How It Works</h2>
+      </div>
+      <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-4">
+        <a aria-label="Call Our Rental Desk" class="flex items-start gap-3.5 rounded-2xl p-4 bg-white transition-all hover:shadow-md" href="tel:+18889057705" style="border:1.5px solid #EF2312">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black" style="background:#EF2312">1</span>
+          <div>
+            <h3 class="text-[15px] font-black mb-1" style="color:#18181B">Call Our Rental Desk</h3>
+            <p class="text-xs leading-snug font-semibold text-zinc-600">Connect with a live car rental specialist in seconds — tell us your airport, city, or port.</p>
+          </div>
+        </a>
+        <a aria-label="Pick Your Vehicle Class" class="flex items-start gap-3.5 rounded-2xl p-4 bg-white transition-all hover:shadow-md" href="tel:+18889057705" style="border:1.5px solid #EF2312">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black" style="background:#EF2312">2</span>
+          <div>
+            <h3 class="text-[15px] font-black mb-1" style="color:#18181B">Pick Your Vehicle Class</h3>
+            <p class="text-xs leading-snug font-semibold text-zinc-600">Compare economy, electric sedans, and 7-seat SUVs with transparent mileage &amp; coverage.</p>
+          </div>
+        </a>
+        <a aria-label="Unlock and Drive" class="flex items-start gap-3.5 rounded-2xl p-4 bg-white transition-all hover:shadow-md" href="tel:+18889057705" style="border:1.5px solid #EF2312">
+          <span class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0 text-white font-black" style="background:#EF2312">3</span>
+          <div>
+            <h3 class="text-[15px] font-black mb-1" style="color:#18181B">Unlock &amp; Drive Away</h3>
+            <p class="text-xs leading-snug font-semibold text-zinc-600">Receive your confirmation code and skip the counter with express terminal pickup.</p>
+          </div>
+        </a>
+      </div>
+      <div class="max-w-sm mx-auto mt-5">
+        <a aria-label="Call +1 (888) 905-7705" class="relative flex items-center justify-center gap-3 w-full rounded-lg py-3 px-5 text-white overflow-hidden" href="tel:+18889057705" style="background:#EF2312;border:2px solid #D4D4D8">
+          <svg class="cta-ring w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="font-black text-[16px]">Call Now: +1 (888) 905-7705</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- EXCLUSIVE CAR RENTAL DEALS CAROUSEL -->
+    <section class="w-full bg-white py-6" id="deals">
+      <div class="w-full px-4 sm:px-8 lg:px-12 xl:px-16">
+        <div class="relative rounded-3xl overflow-hidden w-full bg-white" style="border:1.5px solid #D4D4D8">
+          <div class="px-5 sm:px-8 lg:px-10 pt-6 pb-4">
+            <div class="flex items-center justify-between mb-5 gap-3">
+              <h2 class="text-xl sm:text-3xl md:text-4xl tracking-tight font-black" style="color:#18181B">Exclusive Car Rental Deals</h2>
+              <div class="flex items-center gap-2">
+                <button id="dealsScrollLeft" aria-label="Scroll deals left" class="w-9 h-9 rounded-full flex items-center justify-center bg-white hover:scale-105 transition-transform" style="border:1.5px solid #D4D4D8">
+                  <svg fill="none" height="18" stroke="currentColor" stroke-width="3" style="color:#EF2312" viewBox="0 0 24 24" width="18"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <button id="dealsScrollRight" aria-label="Scroll deals right" class="w-9 h-9 rounded-full flex items-center justify-center bg-white hover:scale-105 transition-transform" style="border:1.5px solid #D4D4D8">
+                  <svg fill="none" height="18" stroke="currentColor" stroke-width="3" style="color:#EF2312" viewBox="0 0 24 24" width="18"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 overflow-x-auto hide-scrollbar pb-1">
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all" data-deal-filter="all" style="background:#EF2312;border:1.5px solid #EF2312;color:#ffffff">All Deals</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all" data-deal-filter="airport" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">Airport Pickup</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all" data-deal-filter="weekly" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">Weekly Savings</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all" data-deal-filter="ev" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">Electric &amp; Luxury</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all" data-deal-filter="suv" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">SUV &amp; Family</button>
+              <button class="deal-tab px-4 py-1.5 rounded-full whitespace-nowrap font-black text-xs transition-all" data-deal-filter="oneway" style="background:#ffffff;border:1.5px solid #D4D4D8;color:#18181B">One-Way</button>
+            </div>
+          </div>
+
+          <div id="dealsCarousel" class="flex gap-5 overflow-x-auto scroll-smooth px-5 sm:px-8 lg:px-10 pb-6 hide-scrollbar" style="scroll-snap-type:x mandatory">
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md" data-deal-cat="airport" style="border:1.5px solid #D4D4D8;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Up to 30% OFF Car Rentals" class="absolute inset-0 w-full h-full object-cover" loading="lazy" src="https://images.unsplash.com/photo-1759002369921-ba54006bff01?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2" style="background:#EF2312">FLASH SALE</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#18181B">Up to 30% OFF*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#18181B">Advance Airport Car Rentals</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-zinc-500">*Save up to 30% on advance airport terminal pickups across 350+ hubs.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">DRIVE30OFF</span>
+                  <a href="tel:+18889057705" class="text-xs underline font-black" style="color:#EF2312">Call to Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md" data-deal-cat="ev" style="border:1.5px solid #D4D4D8;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Executive Electric Sedan Deal" class="absolute inset-0 w-full h-full object-cover" loading="lazy" src="https://images.unsplash.com/photo-1763789381177-cd8a04aaa2ef?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2" style="background:#EF2312">EV &amp; LUXURY</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#18181B">Save $25/Day*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#18181B">Electric &amp; Grand Touring Sedans</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-zinc-500">*Includes contactless digital unlock and fast-charge station access.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">EVDRIVE25</span>
+                  <a href="tel:+18889057705" class="text-xs underline font-black" style="color:#EF2312">Call to Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md" data-deal-cat="suv" style="border:1.5px solid #D4D4D8;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Family SUV Rental Deal" class="absolute inset-0 w-full h-full object-cover object-center" loading="lazy" src="https://images.unsplash.com/photo-1759051980916-7ef4987c18ce?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2" style="background:#EF2312">SUV &amp; FAMILY</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#18181B">Up to 20% OFF*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#18181B">7-Seat SUV &amp; AWD Rentals</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-zinc-500">*Extra cargo capacity, free additional driver options &amp; unlimited miles.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">SUVFAM20</span>
+                  <a href="tel:+18889057705" class="text-xs underline font-black" style="color:#EF2312">Call to Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md" data-deal-cat="weekly" style="border:1.5px solid #D4D4D8;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="Weekly Car Rental Savings" class="absolute inset-0 w-full h-full object-cover object-center" loading="lazy" src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2" style="background:#EF2312">WEEKLY DEAL</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#18181B">1 Day Free*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#18181B">On 7+ Day Car Rentals</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-zinc-500">*Reserve 7 consecutive days or more and unlock automatic multi-day discounts.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">WEEKLY7</span>
+                  <a href="tel:+18889057705" class="text-xs underline font-black" style="color:#EF2312">Call to Claim</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="deal-card group rounded-2xl overflow-hidden flex flex-shrink-0 w-[330px] sm:w-[490px] h-[200px] bg-white transition-all duration-300 hover:shadow-md" data-deal-cat="oneway" style="border:1.5px solid #D4D4D8;scroll-snap-align:start">
+              <div class="relative w-[130px] sm:w-[190px] h-full flex-shrink-0 overflow-hidden">
+                <img alt="One Way Coastal Car Rental" class="absolute inset-0 w-full h-full object-cover" loading="lazy" src="https://images.unsplash.com/photo-1783123932464-4542149005ab?auto=format&fit=crop&w=600&q=80" onerror="this.onerror=null;this.src='assets/images/service-car.svg'" />
+                <div class="absolute top-0 right-0 h-full w-10 rounded-l-full bg-white"></div>
+              </div>
+              <div class="flex-1 p-4 sm:p-5 flex flex-col justify-between min-w-0">
+                <div>
+                  <span class="inline-block px-2.5 py-1 rounded-md text-[10px] uppercase tracking-wider font-black text-white mb-2" style="background:#EF2312">ONE-WAY SPECIAL</span>
+                  <h3 class="text-lg sm:text-xl font-black tracking-tight truncate" style="color:#18181B">Save Up to $50*</h3>
+                  <p class="text-xs sm:text-sm font-black truncate" style="color:#18181B">Airport-to-City &amp; Port Drop-Offs</p>
+                </div>
+                <p class="text-[11px] leading-snug line-clamp-2 font-semibold text-zinc-500">*Reduced drop-off fees on popular interstate &amp; coastal routes.</p>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2.5 py-1 rounded-md font-black text-[11px]" style="background:#FFF9DB;color:#B45309;border:1px solid #FDE047">ONEWAY50</span>
+                  <a href="tel:+18889057705" class="text-xs underline font-black" style="color:#EF2312">Call to Claim</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHO WE ARE & WHY RENT WITH US -->
+    <section class="py-10 sm:py-14 w-full bg-white" id="about">
+      <div class="w-full px-5 sm:px-8 lg:px-12 xl:px-16 space-y-10">
+        <div class="max-w-5xl mx-auto">
+          <div class="text-center mb-6">
+            <h2 class="text-2xl sm:text-3xl font-black" style="color:#18181B">Who We Are</h2>
+            <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#EF2312"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-zinc-200">
+              <h3 class="text-base font-black mb-1" style="color:#18181B">booktriptoday.online</h3>
+              <p class="text-sm leading-relaxed font-semibold text-zinc-600">Was built to make airport, cruise-port, and city car rentals transparent, fast, and stress-free across the USA and worldwide.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-zinc-200">
+              <h3 class="text-base font-black mb-1" style="color:#18181B">The Challenge</h3>
+              <p class="text-sm leading-relaxed font-semibold text-zinc-600">Sorting through mileage caps, hidden airport surcharges, security deposits, and insurance tiers can turn a quick rental into guesswork.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-zinc-200">
+              <h3 class="text-base font-black mb-1" style="color:#18181B">Our Solution</h3>
+              <p class="text-sm leading-relaxed font-semibold text-zinc-600">We pair clear vehicle class options and multi-day discounts with 24/7 live specialists ready to coordinate exact terminal pickup times.</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-[#FAFAFA] border border-zinc-200">
+              <h3 class="text-base font-black mb-1" style="color:#18181B">The Company</h3>
+              <p class="text-sm leading-relaxed font-semibold text-zinc-600"><strong>booktriptoday.online</strong> operates as an independent travel agency offering dedicated ground-fleet coordination.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10-STEP CAR RENTAL PROCESS + IMPORTANT INFORMATION -->
+    <section class="w-full bg-[#FAFAFA] px-5 sm:px-8 lg:px-12 xl:px-16 py-10 border-t border-zinc-200" id="process">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-8">
+          <h2 class="text-2xl sm:text-3xl font-black" style="color:#18181B">How the Car Rental Process Works</h2>
+          <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#EF2312"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-black mb-1 text-[#EF2312]">Step 1: Call or Request Options</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Explore vehicle tiers on booktriptoday.online or call +1 (888) 905-7705 for live terminal availability.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-black mb-1 text-[#EF2312]">Step 2: Compare Vehicle Classes</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Review economy, electric sedan, luxury grand tourer, and 7-seat SUV specifications and luggage space.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-black mb-1 text-[#EF2312]">Step 3: Choose Pickup &amp; Drop-Off</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Select airport terminal, city branch, or cruise pier pickup and optional one-way return.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-black mb-1 text-[#EF2312]">Step 4: Review Full Rental Terms</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Daily rate, taxes, mileage limits, fuel policy, and deposit requirements are disclosed clearly upfront.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-black mb-1 text-[#EF2312]">Step 5: Secure Reservation</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Arrangements are processed securely through authorized reservation systems at booktriptoday.online.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-black mb-1 text-[#EF2312]">Step 6: Instant Voucher Confirmation</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Receive your rental confirmation number, pickup lane details, and after-hours contact info by email.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-black mb-1 text-[#EF2312]">Step 7: Flight Delay Synchronization</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Provide your inbound flight details so pickup windows adjust smoothly if your arrival time shifts.</p></div>
+          <div class="p-5 rounded-xl bg-white border border-zinc-200"><h3 class="text-sm font-black mb-1 text-[#EF2312]">Step 8: 24/7 Extensions &amp; Changes</h3><p class="text-xs sm:text-sm text-zinc-600 font-medium">Need extra rental days or an added driver? Call +1 (888) 905-7705 anytime for fast updates.</p></div>
+        </div>
+
+        <div class="my-8 border-t-2 border-[#EF2312]"></div>
+
+        <div class="bg-white rounded-2xl p-6 border border-zinc-200">
+          <div class="text-center mb-5">
+            <h2 class="text-2xl font-black" style="color:#18181B">Important Rental Information</h2>
+            <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#EF2312"></div>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm font-bold text-[#18181B]">
+            <p class="flex items-start gap-2"><span class="text-green-600 font-black">✓</span><span>booktriptoday.online is an independent travel platform and does not own or operate rental depots.</span></p>
+            <p class="flex items-start gap-2"><span class="text-green-600 font-black">✓</span><span>Valid driver's license, minimum age compliance, and a credit card in the primary driver's name are required at pickup.</span></p>
+            <p class="flex items-start gap-2"><span class="text-green-600 font-black">✓</span><span>Rates and vehicle classes remain subject to fleet availability and supplier rental agreements.</span></p>
+            <p class="flex items-start gap-2"><span class="text-green-600 font-black">✓</span><span>Optional extras (child seats, toll passes, additional drivers, protection plans) are disclosed clearly prior to confirmation.</span></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS SECTION -->
+    <section class="w-full bg-white px-5 sm:px-8 lg:px-12 xl:px-16 py-10" id="faqs">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-7">
+          <h2 class="text-2xl sm:text-3xl font-black" style="color:#EF2312">Car Rental FAQs</h2>
+          <div class="w-12 h-1 rounded-full mt-2 mx-auto" style="background:#EF2312"></div>
+        </div>
+        <div class="flex flex-col gap-3">
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #D4D4D8">
+            <button aria-controls="faq-answer-1" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">01</span>
+              <span class="flex-1 text-sm font-black" style="color:#18181B">Do you operate your own car rental fleet?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-1">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-semibold text-zinc-600">No. booktriptoday.online is an independent travel platform that compares and arranges car rentals across multiple established rental networks worldwide.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #D4D4D8">
+            <button aria-controls="faq-answer-2" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">02</span>
+              <span class="flex-1 text-sm font-black" style="color:#18181B">What documents do I need at vehicle pickup?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-2">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-semibold text-zinc-600">You will need a valid driver's license (and an International Driving Permit where required abroad), your reservation confirmation voucher, and a payment card in the primary renter's name for the security deposit.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #D4D4D8">
+            <button aria-controls="faq-answer-3" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">03</span>
+              <span class="flex-1 text-sm font-black" style="color:#18181B">Are unlimited mileage and one-way rentals available?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-3">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-semibold text-zinc-600">Yes! Most domestic and airport vehicle tiers include unlimited mileage options, and one-way airport-to-city or cruise-port drop-offs are available at participating locations.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #D4D4D8">
+            <button aria-controls="faq-answer-4" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">04</span>
+              <span class="flex-1 text-sm font-black" style="color:#18181B">What happens if my flight arrives late?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-4">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-semibold text-zinc-600">Call our 24/7 desk at +1 (888) 905-7705 or provide your flight number upfront so your pickup window can be updated smoothly without losing your reserved vehicle class.</p></div>
+            </div>
+          </div>
+
+          <div class="faq-card relative rounded-md overflow-hidden bg-white" style="border:1.5px solid #D4D4D8">
+            <button aria-controls="faq-answer-5" aria-expanded="false" class="w-full flex items-center gap-3 px-4 py-3 text-left">
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 text-white text-[11px] font-black" style="background:#EF2312">05</span>
+              <span class="flex-1 text-sm font-black" style="color:#18181B">Can I extend, modify, or cancel my car rental?</span>
+              <span class="flex items-center justify-center w-7 h-7 rounded-full flex-shrink-0 bg-[#FFF9DB] text-[#EF2312]"><svg class="faq-chevron" fill="none" height="16" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24" width="16"><path d="m6 9 6 6 6-6"/></svg></span>
+            </button>
+            <div class="overflow-hidden transition-all duration-300 max-h-0 opacity-0" id="faq-answer-5">
+              <div class="pl-14 pr-4 pb-4"><p class="text-xs sm:text-sm leading-relaxed font-semibold text-zinc-600">Yes. Reach our 24/7 rental support desk at +1 (888) 905-7705 to extend rental days, adjust pickup times, upgrade vehicle tiers, or request a cancellation subject to the reservation's policy.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MASTER FOOTER -->
+  <footer class="w-full bg-white border-t border-gray-200 mt-auto pt-12 pb-10" id="footer" style="border-color:#D4D4D8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 mb-10">
+        <div class="lg:col-span-4 space-y-4">
+          <a aria-label="booktriptoday.online Home" class="inline-block" href="index.html">
+            <img alt="booktriptoday.online" src="assets/images/logo-red.png" style="height:40px;width:auto" />
+            <span class="block text-xs font-bold tracking-widest uppercase text-gray-500 mt-1">booktriptoday.online</span>
+          </a>
+          <p class="text-sm text-gray-600 leading-relaxed font-medium">
+            <strong class="text-[#18181B]">booktriptoday.online</strong> is an independent online travel agency providing car rental reservations, airport pickup coordination, and 24/7 customer support.
+          </p>
+          <div class="space-y-2 pt-1 text-sm text-[#18181B] font-bold">
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#EF2312] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a class="hover:text-[#EF2312] transition-colors" href="mailto:info@booktriptoday.online">info@booktriptoday.online</a>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <svg class="w-4 h-4 text-[#EF2312] flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a class="hover:text-[#EF2312] transition-colors font-black" href="tel:+18889057705" style="color:#EF2312">+1 (888) 905-7705 (24/7 Toll Free Support)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#EF2312] mb-4 pb-2 border-b" style="border-color:#D4D4D8">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm font-bold text-[#18181B]">
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="index.html"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>All-in-One Home</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="flights.html"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>Flights Desk</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="about.html"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>About Us</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="contact.html"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>Contact Us</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="#faqs"><span class="w-1.5 h-1.5 rounded-full bg-[#EF2312]"></span>Rental FAQs</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#EF2312] mb-4 pb-2 border-b" style="border-color:#D4D4D8">Legal &amp; Privacy</h3>
+          <ul class="space-y-2 text-sm font-bold text-[#18181B]">
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="terms-of-service.html"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Terms &amp; Conditions</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="privacy-policy.html"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Privacy Policy</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2" href="disclaimer.html"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Disclaimer</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="cookie" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Cookie Policy</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="advertiser" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Advertiser Disclosure</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3">
+          <h3 class="text-sm font-black uppercase tracking-wider text-[#EF2312] mb-4 pb-2 border-b" style="border-color:#D4D4D8">Rental Policies</h3>
+          <ul class="space-y-2 text-sm font-bold text-[#18181B]">
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="cancellation" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Cancellation &amp; Refund Policy</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="rate_disclosure" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Rate &amp; Deposit Disclosure</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="taxes" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Airport Taxes &amp; Fees Policy</a></li>
+            <li><a class="hover:text-[#EF2312] transition-colors flex items-center gap-2 cursor-pointer" data-policy="fulfillment" href="#"><span class="w-1.5 h-1.5 rounded-full bg-[#D4D4D8]"></span>Fulfillment Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="rounded-xl p-5 mb-8 bg-[#FAFAFA] border" style="border-color:#D4D4D8">
+        <div class="flex items-start gap-3">
+          <svg class="flex-shrink-0 mt-0.5" fill="none" height="20" stroke="#EF2312" stroke-width="2.5" viewBox="0 0 24 24" width="20"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+          <p class="text-xs sm:text-[13px] leading-relaxed text-[#18181B] font-medium">
+            <span class="text-[#EF2312] font-black uppercase tracking-wide">Agency Disclaimer:</span> <strong>booktriptoday.online</strong> ("we," "us," or "our") is an independent online travel platform and does not own or operate car rental depots or vehicle fleets. All vehicle rentals are subject to supplier terms, driver qualification, and fleet availability.
+          </p>
+        </div>
+      </div>
+
+      <div class="border-t pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-bold text-gray-500" style="border-color:#E4E4E7">
+        <p>© 2026 booktriptoday.online. All rights reserved.</p>
+        <div class="flex items-center gap-3 flex-wrap justify-center">
+          <a class="hover:text-[#EF2312]" href="about.html">About</a><span>•</span>
+          <a class="hover:text-[#EF2312]" href="privacy-policy.html">Privacy</a><span>•</span>
+          <a class="hover:text-[#EF2312]" href="terms-of-service.html">Terms</a><span>•</span>
+          <a class="hover:text-[#EF2312]" href="disclaimer.html">Disclaimer</a><span>•</span>
+          <a class="hover:text-[#EF2312]" href="contact.html">Contact</a><span>•</span>
+          <a class="hover:text-[#EF2312] font-black" href="tel:+18889057705" style="color:#EF2312">+1 (888) 905-7705</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE FULL-WIDTH STICKY BOTTOM CALL BAR (< 550px) -->
+  <a href="tel:+18889057705" class="min-[550px]:hidden fixed bottom-0 left-0 right-0 w-full z-[220] flex items-center justify-center gap-2.5 py-4 px-5 text-white font-black text-base shadow-[0_-8px_28px_rgba(0,0,0,0.28)]" style="background:#EF2312">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span>Call +1 (888) 905-7705</span>
+  </a>
+
+  <!-- INTERACTIVE POLICY MODAL -->
+  <div aria-labelledby="modalPolicyTitle" aria-modal="true" class="fixed inset-0 z-[9999] hidden items-center justify-center p-3 sm:p-6 bg-black/60 backdrop-blur-sm" id="policyModal" role="dialog">
+    <div class="relative w-full max-w-4xl max-h-[90vh] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-zinc-200">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-zinc-200 bg-zinc-50 flex-shrink-0">
+        <div>
+          <h3 class="text-xl font-black text-[#EF2312] tracking-tight" id="modalPolicyTitle">Policy Information</h3>
+          <p class="text-xs font-bold text-[#18181B] opacity-75">booktriptoday.online • Official Rental &amp; Agency Policies</p>
+        </div>
+        <button aria-label="Close dialog" class="w-9 h-9 rounded-full bg-zinc-200 hover:bg-zinc-300 flex items-center justify-center text-zinc-700" id="closePolicyModal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/></svg>
+        </button>
+      </div>
+      <div class="flex-1 overflow-y-auto p-6 sm:p-8 text-sm leading-relaxed text-[#18181B] policy-content policy-content-scroll" id="modalPolicyContent"></div>
+      <div class="px-6 py-3.5 border-t border-zinc-200 bg-zinc-50 flex items-center justify-between flex-shrink-0">
+        <span class="text-xs font-bold text-zinc-500">on booktriptoday.online</span>
+        <button class="px-5 py-2 bg-[#EF2312] hover:bg-[#C2180A] text-white text-xs font-black uppercase tracking-wider rounded-lg" id="closePolicyModalBtn">Close Window</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const POLICIES_DATA = {
+      cookie: {
+        title: "Cookie Policy",
+        html: `<div class="callout-box"><p>This Cookie Policy explains how <strong>booktriptoday.online</strong>, uses cookies across its rental and travel pages.</p></div>
+        <h2>Cookie Categories</h2><p>Essential cookies preserve session security; functional and analytics cookies improve navigation and speed. You may adjust cookie preferences in your browser at any time.</p>`
+      },
+      advertiser: {
+        title: "Advertiser Disclosure",
+        html: `<div class="callout-box"><p><strong>booktriptoday.online</strong> is an independent travel platform and does not own or operate car rental fleets.</p></div>
+        <h2>Commercial Relationships</h2><p>booktriptoday.online may display sponsored placements or earn referral commissions on partner vehicle rentals. All options remain subject to supplier availability and terms.</p>`
+      },
+      cancellation: {
+        title: "Cancellation & Refund Policy",
+        html: `<div class="callout-box"><p>Car rental cancellation and refund eligibility on <strong>booktriptoday.online</strong> depends on the vehicle tier, pickup timing, and supplier policy selected at reservation.</p></div>
+        <h2>Modifying or Canceling</h2><p>Call our 24/7 rental desk at <a href="tel:+18889057705" class="font-bold text-[#EF2312]">+1 (888) 905-7705</a> or email <a href="mailto:info@booktriptoday.online" class="font-bold text-[#EF2312]">info@booktriptoday.online</a> with your confirmation code.</p>`
+      },
+      rate_disclosure: {
+        title: "Rate & Deposit Disclosure",
+        html: `<div class="callout-box"><p><strong>booktriptoday.online</strong> presents base daily rates, mileage allowances, fuel policies, and supplier security deposit requirements clearly prior to reservation confirmation.</p></div>
+        <h2>Security Deposits</h2><p>A temporary authorization hold is typically placed by the pickup depot on the primary driver's credit card upon vehicle collection.</p>`
+      },
+      taxes: {
+        title: "Airport Taxes & Fees Policy",
+        html: `<div class="callout-box"><p>Airport concession recovery fees, state/local vehicle rental taxes, facility charges, and any applicable <strong>booktriptoday.online</strong> service fees are disclosed upfront before payment authorization.</p></div>`
+      },
+      fulfillment: {
+        title: "Fulfillment Policy",
+        html: `<div class="callout-box"><p><strong>booktriptoday.online</strong> fulfills rental requests by transmitting driver and pickup details to the supplier network and issuing an email confirmation voucher with pickup instructions.</p></div>`
+      }
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Carousel Left/Right Arrows
+      const fleetCarousel = document.getElementById('fleetCarousel');
+      document.getElementById('fleetScrollLeft')?.addEventListener('click', () => fleetCarousel?.scrollBy({ left: -300, behavior: 'smooth' }));
+      document.getElementById('fleetScrollRight')?.addEventListener('click', () => fleetCarousel?.scrollBy({ left: 300, behavior: 'smooth' }));
+
+      const dealsCarousel = document.getElementById('dealsCarousel');
+      document.getElementById('dealsScrollLeft')?.addEventListener('click', () => dealsCarousel?.scrollBy({ left: -360, behavior: 'smooth' }));
+      document.getElementById('dealsScrollRight')?.addEventListener('click', () => dealsCarousel?.scrollBy({ left: 360, behavior: 'smooth' }));
+
+      // 2. Interactive Tier & Duration Estimator (Zero-Form)
+      let currentRate = 84;
+      let currentTierLabel = 'Electric Luxury';
+      let currentDays = 7;
+      let currentDisc = 0.18;
+
+      const estBadge = document.getElementById('estBadge');
+      const estOriginal = document.getElementById('estOriginal');
+      const estFinal = document.getElementById('estFinal');
+      const estNote = document.getElementById('estNote');
+
+      function updateEstimator() {
+        const raw = currentRate * currentDays;
+        const finalVal = Math.round(raw * (1 - currentDisc));
+        const saved = raw - finalVal;
+        const pct = Math.round(currentDisc * 100);
+        if (estBadge) estBadge.textContent = `${currentDays}-DAY RATE • ${pct}% OFF`;
+        if (estOriginal) estOriginal.textContent = `$${raw.toLocaleString()}`;
+        if (estFinal) estFinal.textContent = `$${finalVal.toLocaleString()}`;
+        if (estNote) estNote.textContent = `Estimated ${currentDays}-day ${currentTierLabel} rental • Saves $${saved.toLocaleString()}`;
+      }
+
+      document.querySelectorAll('.tier-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentRate = parseInt(btn.dataset.rate || '84', 10);
+          currentTierLabel = btn.textContent.split('(')[0].trim();
+          document.querySelectorAll('.tier-btn').forEach((b) => {
+            const active = b === btn;
+            b.style.background = active ? '#EF2312' : '#ffffff';
+            b.style.borderColor = active ? '#EF2312' : '#D4D4D8';
+            b.style.color = active ? '#ffffff' : '#18181B';
+          });
+          updateEstimator();
+        });
+      });
+
+      document.querySelectorAll('.dur-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentDays = parseInt(btn.dataset.days || '7', 10);
+          currentDisc = parseFloat(btn.dataset.disc || '0.18');
+          document.querySelectorAll('.dur-btn').forEach((b) => {
+            const active = b === btn;
+            b.style.background = active ? '#EF2312' : '#ffffff';
+            b.style.borderColor = active ? '#EF2312' : '#D4D4D8';
+            b.style.color = active ? '#ffffff' : '#18181B';
+          });
+          updateEstimator();
+        });
+      });
+
+      // 3. Deal Filter Tabs
+      const dealTabs = document.querySelectorAll('[data-deal-filter]');
+      const dealCards = document.querySelectorAll('.deal-card[data-deal-cat]');
+      dealTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const cat = tab.dataset.dealFilter || 'all';
+          dealTabs.forEach((t) => {
+            const active = t === tab;
+            t.style.background = active ? '#EF2312' : '#ffffff';
+            t.style.borderColor = active ? '#EF2312' : '#D4D4D8';
+            t.style.color = active ? '#ffffff' : '#18181B';
+          });
+          dealCards.forEach((card) => {
+            card.style.display = (cat === 'all' || card.dataset.dealCat === cat) ? 'flex' : 'none';
+          });
+        });
+      });
+
+      // 4. FAQ Accordion
+      const faqButtons = document.querySelectorAll('button[aria-controls^="faq-answer-"]');
+      faqButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const answerEl = document.getElementById(btn.getAttribute('aria-controls'));
+          if (!answerEl) return;
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+
+          faqButtons.forEach((otherBtn) => {
+            if (otherBtn !== btn) {
+              otherBtn.setAttribute('aria-expanded', 'false');
+              const otherEl = document.getElementById(otherBtn.getAttribute('aria-controls'));
+              if (otherEl) {
+                otherEl.classList.remove('max-h-[600px]', 'opacity-100');
+                otherEl.classList.add('max-h-0', 'opacity-0');
+              }
+              const card = otherBtn.closest('.faq-card');
+              if (card) card.style.borderColor = '#D4D4D8';
+              otherBtn.querySelector('.faq-chevron')?.classList.remove('open');
+            }
+          });
+
+          btn.setAttribute('aria-expanded', String(!isExpanded));
+          const card = btn.closest('.faq-card');
+          const chevron = btn.querySelector('.faq-chevron');
+          if (!isExpanded) {
+            answerEl.classList.remove('max-h-0', 'opacity-0');
+            answerEl.classList.add('max-h-[600px]', 'opacity-100');
+            if (card) card.style.borderColor = '#EF2312';
+            chevron?.classList.add('open');
+          } else {
+            answerEl.classList.add('max-h-0', 'opacity-0');
+            answerEl.classList.remove('max-h-[600px]', 'opacity-100');
+            if (card) card.style.borderColor = '#D4D4D8';
+            chevron?.classList.remove('open');
+          }
+        });
+      });
+
+      // 5. Policy Modal
+      const modal = document.getElementById('policyModal');
+      const modalTitle = document.getElementById('modalPolicyTitle');
+      const modalContent = document.getElementById('modalPolicyContent');
+      const closeModal = () => {
+        modal?.classList.add('hidden');
+        modal?.classList.remove('flex');
+        document.body.style.overflow = '';
+      };
+
+      document.querySelectorAll('[data-policy]').forEach((el) => {
+        el.addEventListener('click', (e) => {
+          e.preventDefault();
+          const pol = POLICIES_DATA[el.dataset.policy];
+          if (!pol) return;
+          modalTitle.textContent = pol.title;
+          modalContent.innerHTML = pol.html;
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      document.getElementById('closePolicyModal')?.addEventListener('click', closeModal);
+      document.getElementById('closePolicyModalBtn')?.addEventListener('click', closeModal);
+      modal?.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) closeModal();
+      });
+    });
+  </script>
+</body>
+</html>
